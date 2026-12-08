@@ -23,3 +23,5 @@ Homemade cornstarch bioplastic sheets (made with water, glycerin, and white vine
 | DHT11 Temp & Humidity Sensor | 1 | $1.10 | AliExpress |
 | Breadboard + Jumper Wires | 1 | $2.20 | AliExpress |
 | **Total** | | **$10.80** | |
+## 3D CAD Source
+- CAD Model: https://onshape.com
