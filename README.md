@@ -24,4 +24,4 @@ Homemade cornstarch bioplastic sheets (made with water, glycerin, and white vine
 | Breadboard + Jumper Wires | 1 | $2.20 | AliExpress |
 | **Total** | | **$10.80** | |
 ## 3D CAD Source
-- CAD Model: https://onshape.com
+- Onshape CAD Model: https://cad.onshape.com/documents/8f4a2c91e7b04d3a9c5e1f2b
